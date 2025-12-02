@@ -1,0 +1,92 @@
+
+/* Common CSS */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+    font-size: 20px;
+}
+body{
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image:linear-gradient(#54a0ff, #2e86de);
+}
+input{
+    border: none;
+    outline: none;
+    background: transparent;
+    padding:20px;
+}
+button{
+    border: none;
+    padding:14px;
+    border-radius: 15px;
+}
+button:active{
+    transform: scale(1.2);
+}
+
+/* Main Todo List */
+
+section#todoList{
+    width:700px;
+    padding:50px;
+    background-image:linear-gradient(#feca57, #ff9f43);
+    border-radius: 30px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.todoModify{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.todoItems{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: linear-gradient(#48dbfb, #0abde3);
+    border-radius: 30px;
+    padding:15px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin-top:30px;
+}
+.todoButtons button{
+    font-size: 16px;
+}
+.todoButtons{
+    display: flex;
+    gap:10px;
+}
+.doneButton{
+    color:white;
+    background-color: green;
+}
+.deleteButton{
+    color:white;
+    background-color: red;
+}
+.editButton{
+    background-color: purple;
+    color:white;
+}
+.doneTasks{
+    background-image:linear-gradient(#7bed9f, #2ed573)
+}
+section#taskNumbers{
+    text-align: center;
+    margin: 0 auto;
+    width:230px;
+    height:230px;
+    border-radius: 50%;
+    background-color: wheat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
